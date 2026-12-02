@@ -1,5 +1,11 @@
 # @meshgate/sdk
 
+## 0.3.1
+
+### Patch Changes
+
+- 17a3fd1: Refresh the SDK build and test dependencies. Update the tooling CI matrix to Node 22 and 24; the SDK runtime declaration and public API are unchanged.
+
 ## 0.3.0
 
 ### Minor Changes
